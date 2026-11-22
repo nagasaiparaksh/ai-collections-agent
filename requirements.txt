@@ -1,0 +1,5 @@
+langgraph>=0.2
+pydantic>=2.5
+requests>=2.31
+fastapi>=0.110
+uvicorn>=0.29

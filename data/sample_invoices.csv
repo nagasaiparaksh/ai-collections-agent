@@ -1,0 +1,7 @@
+invoice_id,customer_name,email,phone,amount,currency,due_offset_days,late_payments_12m,relationship_years
+INV-1001,Acme Retail,accounts@acmeretail.example,+91-98765-43210,1250.00,USD,5,0,4.5
+INV-1002,Bluewave Logistics,ap@bluewave.example,+91-98111-22233,8400.50,USD,-12,1,2
+INV-1003,Crestline Foods,finance@crestline.example,+91-99887-76655,15250.00,USD,-38,3,1.5
+INV-1004,Delta Health Clinics,billing@deltahealth.example,+91-90000-11122,3200.00,USD,-75,4,0.8
+INV-1005,Evergreen Studios,pay@evergreen.example,+91-97000-88877,640.75,USD,-3,0,6
+INV-1006,Fjord Analytics,ap@fjord.example,,22100.00,USD,-95,5,0.5
