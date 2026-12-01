@@ -5,7 +5,7 @@ customer's invoice and risk profile. A multi-agent workflow with a built-in qual
 drafts that meet quality standards reach the collections team. It runs on a **locally hosted LLM**
 (Ollama), so sensitive financial data never leaves your machine.
 
-**Stack:** Python, LangGraph, RAG, Pydantic, Ollama, SQLite, Claude
+**Stack:** Python, LangGraph, RAG, Pydantic, Ollama, SQLite
 
 ## How it works
 
